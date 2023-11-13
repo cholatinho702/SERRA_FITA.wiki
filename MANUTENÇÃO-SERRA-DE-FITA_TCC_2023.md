@@ -3,18 +3,24 @@ Por esse fator uma das principais operações no processo de usinagem é efetuar
 Por esse motivo, durante as aulas de projetos e após explorarmos diferentes espaços da escola tendo esta outra máquina na oficina, porém inutilizável por ser um modelo antigo demonstrando muitos problemas em sua parte elétrica, em suas engrenagens e em seu sistema de acionamento automático. Então, após esses acontecimentos, de início o grupo realizou discussões e decidiu como projeto reformar e aprimorar a máquina serra de fita da marca “Ronemak”, desse modo deixando o serviço mais rápido e com mais segurança ao operador. Porém, após a análise estrutural da máquina, no trabalho será aplicado os recursos da indústria 4.0. 
  
 
-1.1 Objetivo Geral
+1.1 OBJETIVO GERAL:
+
 Essas atividades de manutenção e os conceitos da indústria 4.0 serão aplicados na máquina de serra fita como objetivo primordial, pelo fato de que nos últimos anos depois da revolução industrial os mecanismos de trabalho se tornaram mais sofisticados e tecnológicos, para ser realizado tanto a manutenção e como a construção de uma máquina. E por consequência disso, o foco do trabalho é a atualização do manual- datado e requalificado como já citado em 1990- com a aplicação da indústria 4.0 e que a partir dessa atualização se dará início a uma manutenção mais eficaz, pelo conhecimento mais amplo do funcionamento do dispositivo e de seus acessórios internos e externos.
-1.2 Objetivos Específicos
+
+1.2 OBJETIVOS ESPECIFICOS:
+
 Dentro da manutenção 4.0, os recursos, as vistas e as dimensões dos componentes da máquina serão exploradas por meio de desenhos e vistas explodidas para que o operador tenha um conhecimento amplo do equipamento e se houver novamente a necessidade da manutenção, o operador não terá dificuldade de encontrar o erro. Interessante que dentro dessa nova revolução da tecnologia 4.0 é que a máquina de serra de fita possui as duas caixas para o funcionamento: caixa de engrenagem e a caixa de velocidade, mecanismo essas essências para o funcionamento interno, porém, dentro desses ferramentais seus componentes como rolamento, polia, eixo, engrenagem, parafuso e etc., não são representados no manual convencional nos desenhos e apenas citados como material parte da caixa.
 Logo após, o desenvolvimento do manual será aprimorado a padronização do código de segurança ABNT, pois decorrente o painel atual não está de acordo com a NR-12. Esta Norma Regulamentadora e seus anexos definem referências técnicas, princípios fundamentais e medidas de proteção para garantir a saúde e a integridade física dos trabalhadores e estabelece requisitos mínimos para a prevenção de acidentes e doenças do trabalho nas fases de projeto e de utilização de máquinas e equipamentos de todos os tipos, e ainda à sua fabricação, importação, comercialização, exposição e cessão a qualquer título, em todas as atividades econômicas, sem prejuízo da observância do disposto nos demais normas Regulamentadoras – NR aprovadas pela Portaria nº 3.214, de 8 de junho de 1978, nas normas técnicas oficiais e, na ausência ou omissão destas, nas normas internacionais aplicáveis.
 Interessante notarmos o grau de relevância que o foco do TCC terá, que é o manual, pois somente a partir da desmontagem e o estudo complexo da máquina que será possível a manutenção devidamente feita.
 
-1.3. Justificativa
+1.3. JUSTIFICATIVA:
+
 O presente trabalho tem como objetivo apresentar explicações sobre a escolha do projeto final do curso técnico em eletromecânica, para atingir tal objetivo é necessário expor um acontecimento durante o desenvolvimento das aprendizagens na oficina e laboratórios. 
 Ademais, o projeto da manutenção da serra de fita consiste em abranger as diferentes áreas da eletromecânica como por exemplo soldagem, usinagem, desenhos no software Inventor, além de planejamentos e gerenciamento do tempo, a realização desse trabalho permitirá a máquina entrar nos padrões das normas vigentes, visto que através dos docentes à última atualização e construção do manual da serra circular foi feito na década de 1990, e a manutenção devidamente realizada foi feita no ano de 2018. Concluindo a manutenção dessa máquina irá torná-la novamente eficiente para o aprendizado dos estudantes e melhorará o tempo de trabalho por ter duas serras de fita em pleno funcionamento.      
 
-2 DESENVOLVIMENTO 
+
+2 DESENVOLVIMENTO: 
+
 O trabalho se deu início com as hipóteses de como a máquina ficaria com as averiguações dos problemas internos e externos da máquina, que são os componentes elétricos e mecânicos. O primeiro erro externo encontrado foi a iluminação de segurança e o não corte da serra, as poeiras, ferrugens, e até fora da norma de segurança. Diante disso, os estudos começam a partir dos estudos do manual de funcionamentos de todos os componentes internos na máquina, sua última manutenção, e como é o funcionamento da caixa de engrenagens, a caixa de velocidade, o motor, e o compressor de ar. 
  	E por isso começasse através a desmontagem dos equipamentos internos e externos da máquina, começando pelo desligamento do quadro de alimentação. Logo após isso ser feito, os componentes da máquina (Disjuntores, fios de cobre, ligação do motor trifásico, as polias,
 a esmerilhadeira, a serra de corte, as engrenagens, as marchas de velocidade), foram bloqueados pelo sistema de segurança. Segue-se a condições encontrada da máquina:
